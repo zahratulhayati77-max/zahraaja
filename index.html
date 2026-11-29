@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -302,6 +303,81 @@ section {
     background: #666;
 }
 
+/* BIODATA DIRI - TAMBAHAN */
+.biodata {
+    background: linear-gradient(135deg,#eeeeee,#ffffff);
+}
+
+.biodata-container {
+    max-width: 950px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 30px;
+    box-shadow: 0 8px 25px #00000015;
+}
+
+.biodata-profile {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.biodata-profile img {
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 7px solid #eeeeee;
+    box-shadow: 0 8px 20px #00000020;
+}
+
+.biodata-profile h2 {
+    margin-top: 18px;
+    font-size: 28px;
+    color: #222;
+}
+
+.biodata-profile p {
+    color: #888;
+    font-weight: 800;
+}
+
+.biodata-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 18px;
+}
+
+.biodata-item {
+    background: #f7f7f7;
+    padding: 20px;
+    border-radius: 18px;
+    border-left: 5px solid #999;
+}
+
+.biodata-item h4 {
+    color: #777;
+    margin-bottom: 8px;
+}
+
+.biodata-item p {
+    color: #333;
+    font-weight: 800;
+}
+
+.biodata-description {
+    margin-top: 25px;
+    padding: 25px;
+    background: #f7f7f7;
+    border-radius: 20px;
+    line-height: 1.9;
+    text-align: center;
+}
+
+.biodata-description h3 {
+    margin-bottom: 15px;
+}
+
 /* ABOUT */
 .about {
     background: #eeeeee;
@@ -376,6 +452,15 @@ footer p {
     .google-sheet {
         height: 650px;
     }
+
+    .biodata-container {
+        padding: 20px;
+    }
+
+    .biodata-profile img {
+        width: 160px;
+        height: 160px;
+    }
 }
 </style>
 </head>
@@ -389,12 +474,14 @@ footer p {
     <ul class="nav-menu">
         <li><a href="#home">Home</a></li>
         <li><a href="#menu">Menu</a></li>
+        <li><a href="#biodata">Biodata</a></li>
         <li><a href="#about">Tentang</a></li>
     </ul>
 </nav>
 
 <!-- BERANDA -->
 <header class="hero" id="home">
+
     <div class="hero-text">
 
         <div class="small-title">
@@ -417,9 +504,11 @@ footer p {
         <a href="#menu" class="btn">
             Jelajahi Website ♡
         </a>
+
     </div>
 
     <div class="hero-image">🐼</div>
+
 </header>
 
 <!-- MENU UTAMA -->
@@ -436,6 +525,13 @@ footer p {
             <div class="menu-icon pink">👩🏻‍🎓</div>
             <h3>Biodata</h3>
             <p>Kenali saya lebih dekat.</p>
+        </a>
+
+        <!-- MENU BIODATA DIRI TAMBAHAN -->
+        <a href="#biodata" class="menu-card">
+            <div class="menu-icon pink">💗</div>
+            <h3>Biodata Diri</h3>
+            <p>Informasi lengkap tentang saya.</p>
         </a>
 
         <a href="gallery.html" class="menu-card">
@@ -485,6 +581,99 @@ footer p {
             <h3>Data</h3>
             <p>Kumpulan data.</p>
         </a>
+
+    </div>
+</section>
+
+<!-- BIODATA DIRI TAMBAHAN -->
+<section class="biodata" id="biodata">
+
+    <div class="section-title">
+        <h2>🐼 Biodata Diri Saya</h2>
+        <p>♡ Kenali lebih dekat tentang Zahratul Hayati ♡</p>
+    </div>
+
+    <div class="biodata-container">
+
+        <div class="biodata-profile">
+
+            <!-- GANTI FOTO-PROFIL.JPG DENGAN FOTO KAMU -->
+            <img src="foto-profil.jpg"
+                 alt="Foto Profil Zahratul Hayati">
+
+            <h2>Zahratul Hayati</h2>
+            <p>👩🏻‍🎓 Mahasiswi Aktif</p>
+
+        </div>
+
+        <div class="biodata-grid">
+
+            <div class="biodata-item">
+                <h4>👩 Nama Lengkap</h4>
+                <p>Zahratul Hayati</p>
+            </div>
+
+            <div class="biodata-item">
+                <h4>🎓 Status</h4>
+                <p>Mahasiswi Aktif</p>
+            </div>
+
+            <div class="biodata-item">
+                <h4>📅 Tempat, Tanggal Lahir</h4>
+                <p>Isi tempat dan tanggal lahir</p>
+            </div>
+
+            <div class="biodata-item">
+                <h4>🏠 Alamat</h4>
+                <p>Isi alamat tempat tinggal</p>
+            </div>
+
+            <div class="biodata-item">
+                <h4>📧 Email</h4>
+                <p>Isi alamat email</p>
+            </div>
+
+            <div class="biodata-item">
+                <h4>📱 Nomor HP</h4>
+                <p>Isi nomor telepon</p>
+            </div>
+
+            <div class="biodata-item">
+                <h4>🎨 Hobi</h4>
+                <p>Menyanyi</p>
+            </div>
+
+            <div class="biodata-item">
+                <h4>💗 Kesukaan</h4>
+                <p>Panda, musik, dan lainnya</p>
+            </div>
+
+        </div>
+
+        <div class="biodata-description">
+
+            <h3>♡ Tentang Saya ♡</h3>
+
+            <p>
+                Halo semuanya! Perkenalkan, nama saya
+                Zahratul Hayati. Saya merupakan seorang
+                mahasiswi aktif yang senang belajar,
+                mengembangkan kemampuan, dan mencoba
+                berbagai pengalaman baru.
+
+                Website ini menjadi salah satu media
+                untuk memperkenalkan diri, membagikan
+                kegiatan, serta menampilkan hasil karya
+                dan tugas perkuliahan saya.
+
+                Terima kasih sudah berkunjung! 🐼
+            </p>
+
+        </div>
+
+        <div class="form-back">
+            <a href="#menu">🐼 Kembali ke Menu</a>
+        </div>
 
     </div>
 </section>
@@ -540,7 +729,7 @@ footer p {
 
         <iframe
             class="google-sheet"
-            src="https://docs.google.com/spreadsheets/d/e/2PACX-1vRvmsYKKDppFFciIHKThMoVyfLZfz5pyyDY9-zsB4F1KWhUEMYoMdCst-cPyn3iTWxI7wDRdKt-8_tO/pubhtml?widget=true&amp;headers=false"
+            src="https://docs.google.com/spreadsheets/d/e/2PACX-1vRvmsYKKDppFFciIHKThMoVyfLZfz5pyyDY9-zsB4F1KWhUEMYoMdCst-cPyn3iTWxI7wDRdKt-8_tO/pubhtml?widget=true&headers=false"
             title="Data Tugas 2"
             loading="lazy">
         </iframe>
